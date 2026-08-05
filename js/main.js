@@ -279,7 +279,7 @@ if (contactForm) {
     if (!message) { showStatus('error', 'Please enter a message.'); return; }
 
     // Check key is configured
-    if (WEB3_ACCESS_KEY === 'YOUR_ACCESS_KEY_HERE') {
+    if (WEB3_ACCESS_KEY === '885026ba-0641-4450-b184-c2ca7b53b3fd') {
       // Fallback to mailto if key not yet set
       const body   = `Name: ${name}\nEmail: ${email}\n\n${message}`;
       const mailto = `mailto:yourname@university.edu.bd?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
