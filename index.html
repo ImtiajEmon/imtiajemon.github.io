@@ -1,0 +1,1155 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO -->
+  <title>Imtiaj — Lecturer &amp; ML Researcher | CSE</title>
+  <meta name="description" content="Personal academic website of [Imtiaj Hossain], Lecturer in Computer Science and Engineering, researcher in machine learning, computer vision, and NLP.">
+  <meta name="author" content="Imtiaj Hossain">
+  <link rel="canonical" href="https://yourdomain.com/">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Imtiaj Hossain — Lecturer &amp; ML Researcher">
+  <meta property="og:description" content="Academic portfolio of [Imtiaj Hossain] — research, publications, teaching, and contact.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yourdomain.com/">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/sections.css">
+</head>
+<body>
+
+  <!-- Reading Progress Bar -->
+  <div id="progress-bar" aria-hidden="true"></div>
+
+  <!-- ─── NAVBAR ─────────────────────────────────────────────── -->
+  <header id="navbar" role="banner">
+    <div class="container nav-inner">
+
+      <a href="#hero" class="nav-logo" aria-label="Home">
+        <span class="dot" aria-hidden="true"></span>
+        MIH
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <!--<a href="#publications">Publications</a>-->
+        <a href="#teaching">Teaching</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#blog">Blog</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+          <!-- Icon injected by JS -->
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <a href="cv.pdf" download="cv.pdf" class="btn-nav" aria-label="Download CV PDF">Download CV</a>
+        <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Mobile nav drawer -->
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+    <a href="#about">About</a>
+    <a href="#research">Research</a>
+    <a href="#publications">Publications</a>
+    <a href="#teaching">Teaching</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#blog">Blog</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- ─── MAIN CONTENT ────────────────────────────────────────── -->
+  <main id="main-content">
+
+    <!-- Sections — each lives in its own file for easy editing -->
+    <!-- Hero -->
+    <section id="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <div class="hero-eyebrow fade-in">
+              <span class="dot"></span>
+              Available for PhD &amp; Research Collaborations
+            </div>
+            <h1 class="hero-title fade-in">
+              <!--Building <em>Intelligent</em><br>Systems that<br>Generalise-->
+              Md Imtiaj <em>Hossain</em>
+            </h1>
+            <p class="hero-bio fade-in">
+              Lecturer &amp; Researcher in Machine Learning.
+            </p>
+            <div class="hero-tags fade-in">
+              <span class="tag">Machine Learning</span>
+              <span class="tag">Computer Vision</span>
+              <span class="tag">Deep Learning</span>
+              <span class="tag">NLP</span>
+              <span class="tag">Data Science</span>
+            </div>
+            <div class="hero-buttons fade-in">
+              <a href="cv.pdf" download="CV.pdf" class="btn btn-primary">
+                <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                Download CV
+              </a>
+              <a href="#research" class="btn btn-outline">View Research</a>
+              <a href="#contact" class="btn btn-outline">Contact Me</a>
+            </div>
+            <div class="hero-stats fade-in">
+              <div class="hero-stat">
+                <strong>4+</strong>
+                <span>Years Teaching</span>
+              </div>
+              <!--<div class="hero-stat">
+                <strong>12+</strong>
+                <span>Publications</span>
+              </div>
+              <div class="hero-stat">
+                <strong>200+</strong>
+                <span>Citations</span>
+              </div>-->
+              <div class="hero-stat">
+                <strong>1+</strong>
+                <span>Research</span>
+              </div>
+              <div class="hero-stat">
+                <strong>5+</strong>
+                <span>Project</span>
+              </div>
+            </div>
+          </div>
+          <div class="hero-portrait fade-in">
+            <div class="portrait-frame">
+              <img src="images/profile.jpg" alt="Md Imtiaj Hossain" class="portrait-img">
+            </div>
+            <div class="portrait-badge">
+              <div class="badge-icon">💼</div>
+              <div>
+                <div class="badge-text">Lecturer, Dept. of CSE</div>
+                <div class="badge-sub">Daffodil International University (DIU)</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+      <div class="container">
+        <div class="section-header fade-in">
+          <span class="label">About Me</span>
+          <h2>Who am I</h2>
+          <p>A brief introduction to who I am, what drives my research, and where I'm headed.</p>
+        </div>
+        <div class="about-grid">
+
+          <!-- Left: Bio + Education -->
+          <div class="about-left">
+            <div class="about-text fade-in">
+              <p>I am a Lecturer in the Department of Computer Science and Engineering at Daffodil International University (DIU), where I teach undergraduate courses. My research interests lie at the intersection of deep learning and real-world applications..</p>
+              <p>My work focuses on developing intelligent systems that can perceive and interpret visual data. I am passionate about building methods that are not only technically rigorous but also practically deployable.</p>
+              <p>I am continuously expanding my knowledge in this field with the goal of pursuing foundational research under the mentorship of distinguished researchers in artificial intelligence and machine learning.</p>
+            </div>
+
+            <div class="about-education fade-in">
+              <span class="label">
+                <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display:inline;vertical-align:middle;margin-right:5px"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                Education
+              </span>
+              <div class="edu-timeline">
+                <!--<div class="edu-item current">
+                  <div class="edu-dot"></div>
+                  <div class="edu-current-badge">
+                    <span class="pulse"></span>Current
+                  </div>
+                  <div class="edu-degree">M.Sc. in Computer Science &amp; Engineering</div>
+                  <div class="edu-institution">[University Name]</div>
+                  <div class="edu-period">2020 – Present</div>
+                  <div class="edu-detail">Research Track · Thesis: "Self-Supervised Vision Models for Low-Resource Medical Imaging"</div>
+                </div>-->
+                <div class="edu-item">
+                  <div class="edu-dot"></div>
+                  <div class="edu-degree">B.Sc. in Computer Science &amp; Engineering</div>
+                  <div class="edu-institution">BRAC University</div>
+                  <!--<div class="edu-period">2015 – 2019</div>-->
+                  <div class="edu-detail">Graduated with highest distinction</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Personal Info + PhD Interests -->
+          <div class="about-right fade-in">
+            <div class="info-block">
+              <h4>Personal Info</h4>
+              <div class="info-boxes">
+                <div class="info-box">
+                  <div class="info-box-label"><span>📍</span> Location</div>
+                  <div class="info-box-value">Dhaka, Bangladesh</div>
+                </div>
+                <div class="info-box">
+                  <div class="info-box-label"><span>🏛️</span> Position</div>
+                  <div class="info-box-value">Lecturer, Dept. of CSE</div>
+                </div>
+                <div class="info-box">
+                  <div class="info-box-label"><span>📧</span> Email</div>
+                  <div class="info-box-value">Work: imtiajhossain.cse@diu.edu.bd</div>
+                  <div class="info-box-value">Personal: imtiaj.10110@gmail.com</div>
+                </div>
+                <div class="info-box">
+                  <div class="info-box-label"><span>🔬</span> Research</div>
+                  <div class="info-box-value">ML · CV · Deep Learning</div>
+                </div>
+                <div class="info-box">
+                  <div class="info-box-label"><span>🌐</span> Languages</div>
+                  <div class="info-box-value">Bengali · English (Fluent)</div>
+                </div>
+                <!--<div class="info-box">
+                  <div class="info-box-label"><span>📅</span> Availability</div>
+                  <div class="info-box-value">PhD 2025–26 cycle</div>
+                </div>-->
+              </div>
+            </div>
+
+            <div class="phd-block">
+              <h4>PhD Interests</h4>
+              <div class="phd-pills">
+                <span class="skill-pill">Machine Learning</span>
+                <span class="skill-pill">Deep Learning</span>
+                <span class="skill-pill">Artificial Intelligence</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Research -->
+    <section id="research">
+      <div class="container">
+        <div class="section-header fade-in">
+          <span class="label">Research</span>
+          <h2>Active Research Areas</h2>
+          <p>Ongoing and recent research at the frontier of Machine Learning and Computer Vision.</p>
+        </div>
+        <div class="pub-filters fade-in" id="research-filters">
+          <button class="pub-filter active" data-filter="all">All</button>
+          <button class="pub-filter" data-filter="active">Active</button>
+          <button class="pub-filter" data-filter="ongoing">Ongoing</button>
+          <button class="pub-filter" data-filter="completed">Completed</button>
+        </div>
+
+        <div class="cards-grid" id="research-grid">
+
+          <!-- Card 1 -->
+          <!--<div class="card fade-in">
+            <div class="card-header">
+              <div class="card-header-left">
+                <div class="card-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3v18m0 0h10a2 2 0 0 0 2-2v-4M9 21H5a2 2 0 0 1-2-2v-4m0 0h18"/></svg>
+                </div>
+                <h3>Medical Image Segmentation</h3>
+              </div>
+              <span class="card-badge active"><span class="card-badge-dot"></span>Active</span>
+            </div>
+            <p class="card-desc">Lightweight transformer-based architectures for organ and lesion segmentation in low-resource clinical settings, with semi-supervised learning to reduce annotation costs.</p>
+            <div class="card-tags-plain">
+              <span class="card-tag-plain">U-Net</span>
+              <span class="card-tag-plain">ViT</span>
+              <span class="card-tag-plain">Semi-supervised</span>
+            </div>
+            <div class="card-tags-accent">
+              <span class="card-tag-accent">PyTorch</span>
+              <span class="card-tag-accent">Medical AI</span>
+              <span class="card-tag-accent">Transformers</span>
+            </div>
+            <div class="card-links">
+              <a href="#" class="card-link">
+                <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Paper
+              </a>
+              <a href="#" class="card-link">
+                <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                Code
+              </a>
+            </div>
+          </div>-->
+
+          <!-- Card 2 -->
+          <!--<div class="card fade-in">
+            <div class="card-header">
+              <div class="card-header-left">
+                <div class="card-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+                </div>
+                <h3>Self-Supervised Representation Learning</h3>
+              </div>
+              <span class="card-badge active"><span class="card-badge-dot"></span>Active</span>
+            </div>
+            <p class="card-desc">Contrastive and masked image modelling approaches allowing vision models to learn rich representations from unlabelled data.</p>
+            <div class="card-tags-plain">
+              <span class="card-tag-plain">SimCLR</span>
+              <span class="card-tag-plain">MAE</span>
+              <span class="card-tag-plain">DINO</span>
+            </div>
+            <div class="card-tags-accent">
+              <span class="card-tag-accent">Contrastive</span>
+              <span class="card-tag-accent">Masking</span>
+              <span class="card-tag-accent">Pretraining</span>
+            </div>
+            <div class="card-links">
+              <a href="#" class="card-link">
+                <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Paper
+              </a>
+              <a href="#" class="card-link">
+                <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                Code
+              </a>
+            </div>
+          </div>-->
+
+          <!-- Card 3 -->
+          <!--<div class="card fade-in">
+            <div class="card-header">
+              <div class="card-header-left">
+                <div class="card-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+                </div>
+                <h3>Bengali NLP &amp; Low-Resource Languages</h3>
+              </div>
+              <span class="card-badge ongoing"><span class="card-badge-dot"></span>Ongoing</span>
+            </div>
+            <p class="card-desc">Building foundational NLP resources and models for Bengali — including NER, sentiment analysis, and text classification benchmarks for low-resource settings.</p>
+            <div class="card-tags-plain">
+              <span class="card-tag-plain">BERT</span>
+              <span class="card-tag-plain">NER</span>
+              <span class="card-tag-plain">Low-resource</span>
+            </div>
+            <div class="card-tags-accent">
+              <span class="card-tag-accent">Bengali</span>
+              <span class="card-tag-accent">Multilingual</span>
+              <span class="card-tag-accent">Benchmarking</span>
+            </div>
+            <div class="card-links">
+              <a href="#" class="card-link">
+                <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Dataset
+              </a>
+              <a href="#" class="card-link">
+                <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Paper
+              </a>
+            </div>
+          </div>-->
+
+          <!-- Card 4 -->
+          <div class="card fade-in" data-status="completed">
+            <div class="card-header">
+              <div class="card-header-left">
+                <div class="card-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                </div>
+                <h3>A Deep Learning Architecture</h3>
+              </div>
+              <span class="card-badge completed"><span class="card-badge-dot"></span>Completed</span>
+            </div>
+            <p class="card-desc">ConcentrateNet: A Deep Learning Architecture for Analyzing Students’ Concentration in Online Courses Through Webcam</p>
+            <!--<div class="card-tags-plain">
+              <span class="card-tag-plain">Pruning</span>
+              <span class="card-tag-plain">Distillation</span>
+              <span class="card-tag-plain">NAS</span>
+            </div>-->
+            <div class="card-tags-accent">
+              <span class="card-tag-accent">Deep Learning</span>
+              <span class="card-tag-accent">Concentration Level</span>
+              <span class="card-tag-accent">Online Learning</span>
+              <span class="card-tag-accent">MOOC</span>
+              <span class="card-tag-accent">ConcentrateNet</span>
+            </div>
+            <div class="card-links">
+              <a href="#research" class="card-link">
+                <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Read Abstract
+              </a>
+              <!--<a href="#" class="card-link">
+                <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Demo
+              </a>-->
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Publications -->
+    <!--<section id="publications">
+      <div class="container">
+        <div class="section-header fade-in">
+          <span class="label">Publications</span>
+          <h2>Selected Works</h2>
+          <p>Peer-reviewed journal articles, and conference papers.</p>
+        </div>
+        <div class="pub-filters fade-in">
+          <button class="pub-filter active">All</button>
+          <button class="pub-filter">Journal</button>
+          <button class="pub-filter">Conference</button>
+          <button class="pub-filter">Under Review</button>
+        </div>
+        <div class="pub-list fade-in">
+
+          <div class="pub-item" data-type="journal">
+            <div class="pub-item-inner">
+              <div class="pub-year">2024</div>
+              <div>
+                <span class="pub-venue-badge journal">Journal</span>
+                <div class="pub-title">Lightweight Transformer Networks for Real-Time Medical Image Segmentation</div>
+                <div class="pub-authors"><strong>Your Name</strong>, Co-Author A, Co-Author B</div>
+                <div class="pub-venue-name">IEEE Transactions on Medical Imaging, Vol. 43, Issue 5</div>
+                <div class="pub-actions">
+                  <a href="#" class="pub-action">PDF →</a>
+                  <a href="#" class="pub-action">DOI →</a>
+                  <a href="#" class="pub-action">BibTeX →</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="pub-item" data-type="conference">
+            <div class="pub-item-inner">
+              <div class="pub-year">2024</div>
+              <div>
+                <span class="pub-venue-badge conference">Conference</span>
+                <div class="pub-title">Contrastive Self-Supervised Pretraining for Low-Resource Vision Tasks</div>
+                <div class="pub-authors"><strong>Your Name</strong>, Co-Author C</div>
+                <div class="pub-venue-name">CVPR 2024 — IEEE/CVF Conference on Computer Vision and Pattern Recognition</div>
+                <div class="pub-actions">
+                  <a href="#" class="pub-action">PDF →</a>
+                  <a href="#" class="pub-action">Slides →</a>
+                  <a href="#" class="pub-action">Code →</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="pub-item" data-type="review">
+            <div class="pub-item-inner">
+              <div class="pub-year">2024</div>
+              <div>
+                <span class="pub-venue-badge review">Under Review</span>
+                <div class="pub-title">BengaliNER: A Benchmark Dataset for Named Entity Recognition in Bengali</div>
+                <div class="pub-authors"><strong>Your Name</strong>, Co-Author D, Co-Author E</div>
+                <div class="pub-venue-name">Submitted to EMNLP 2024</div>
+                <div class="pub-actions">
+                  <a href="#" class="pub-action">Preprint →</a>
+                  <a href="#" class="pub-action">Dataset →</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="pub-item" data-type="preprint">
+            <div class="pub-item-inner">
+              <div class="pub-year">2023</div>
+              <div>
+                <span class="pub-venue-badge preprint">Preprint</span>
+                <div class="pub-title">Masked Autoencoders for Domain-Agnostic Visual Pretraining</div>
+                <div class="pub-authors"><strong>Your Name</strong>, Co-Author F</div>
+                <div class="pub-venue-name">arXiv:2312.XXXXX</div>
+                <div class="pub-actions">
+                  <a href="#" class="pub-action">arXiv →</a>
+                  <a href="#" class="pub-action">Code →</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="pub-item" data-type="conference">
+            <div class="pub-item-inner">
+              <div class="pub-year">2023</div>
+              <div>
+                <span class="pub-venue-badge conference">Conference</span>
+                <div class="pub-title">Efficient Object Detection in Aerial Imagery via Multi-Scale Attention</div>
+                <div class="pub-authors"><strong>Your Name</strong>, Co-Author G, Co-Author H</div>
+                <div class="pub-venue-name">ICCV 2023 — International Conference on Computer Vision</div>
+                <div class="pub-actions">
+                  <a href="#" class="pub-action">PDF →</a>
+                  <a href="#" class="pub-action">Poster →</a>
+                  <a href="#" class="pub-action">BibTeX →</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>-->
+
+
+    <!-- Teaching -->
+    <section id="teaching">
+      <div class="container">
+        <div class="section-header fade-in">
+          <span class="label">Teaching</span>
+          <h2>Courses &amp; Instruction</h2>
+          <p>Courses I teach at undergraduate level in the Department of CSE.</p>
+        </div>
+        <div class="course-grid">
+          <div class="course-card fade-in">
+            <span class="course-code">CSE111</span>
+            <h3>Object Oriented Programming</h3>
+            <p>Develops the principles of object-oriented software development, emphasizing modular design, code reusability, abstraction, and maintainable application development.</p>
+            <div class="course-meta">
+              <div class="course-meta-item"><strong>Level</strong>1st Year UG</div>
+              <div class="course-meta-item"><strong>Credits</strong>3.0</div>
+            </div>
+          </div>
+          <div class="course-card fade-in">
+            <span class="course-code">CSE220</span>
+            <h3>Data Structures</h3>
+            <p>Introduces fundamental data organization techniques and efficient data management strategies, with an emphasis on designing scalable and high-performance real life applications.</p>
+            <div class="course-meta">
+              <div class="course-meta-item"><strong>Level</strong>2nd Year UG</div>
+              <div class="course-meta-item"><strong>Credits</strong>3.0</div>
+            </div>
+          </div>
+          <div class="course-card fade-in">
+            <span class="course-code">CSE221</span>
+            <h3>Algorithms Design &amp; Analysis</h3>
+            <p>Explores algorithmic design, analysis, and optimization, focusing on computational efficiency, problem-solving methodologies, and performance evaluation.</p>
+            <div class="course-meta">
+              <div class="course-meta-item"><strong>Level</strong>2nd Year UG</div>
+              <div class="course-meta-item"><strong>Credits</strong>3.0</div>
+            </div>
+          </div>
+          <div class="course-card fade-in">
+            <span class="course-code">CSE230</span>
+            <h3>Discrete Mathematics</h3>
+            <p>Provides the mathematical foundations of computer science, strengthening logical reasoning, analytical thinking, and formal problem-solving skills essential for computing.</p>
+            <div class="course-meta">
+              <div class="course-meta-item"><strong>Level</strong>2nd Year UG</div>
+              <div class="course-meta-item"><strong>Credits</strong>3.0</div>
+            </div>
+          </div>
+          <div class="course-card fade-in">
+            <span class="course-code">CSE260</span>
+            <h3>Digital Logic Design</h3>
+            <p>Covers the principles of digital systems and hardware design, enabling students to understand the architecture and operation of modern computing devices.</p>
+            <div class="course-meta">
+              <div class="course-meta-item"><strong>Level</strong>2nd Year UG</div>
+              <div class="course-meta-item"><strong>Credits</strong>3.0</div>
+            </div>
+          </div>
+          <div class="course-card fade-in">
+            <span class="course-code">CSE423</span>
+            <h3>Computer Graphics</h3>
+            <p>Introduces the mathematical and computational principles of computer-generated imagery, focusing on visual rendering, geometric modeling, and interactive graphics applications.</p>
+            <div class="course-meta">
+              <div class="course-meta-item"><strong>Level</strong>4th Year UG</div>
+              <div class="course-meta-item"><strong>Credits</strong>3.0</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience">
+      <div class="container">
+        <div class="section-header fade-in"><span class="label">Experience</span><h2>Academic &amp; Professional History</h2></div>
+        <div class="exp-list">
+
+          <div class="exp-card fade-in">
+            <div class="exp-logo">
+              <img src="logos/diulogo.jpg" alt="DIU" onerror="this.parentElement.textContent='UNI'">
+            </div>
+            <div class="exp-body">
+              <div class="exp-header">
+                <div class="exp-role-block">
+                  <div class="exp-role">Lecturer</div>
+                  <div class="exp-org">Dept. of Computer Science &amp; Engineering, Daffodil International University (DIU)</div>
+                </div>
+                <div class="exp-meta">
+                  <span class="exp-badge"><span class="exp-badge-dot"></span>Current</span>
+                  <span class="exp-period">Sep 2025 – Present</span>
+                </div>
+              </div>
+              <div class="exp-desc">
+                <p>Full-time academic position delivering lectures, supervising undergraduate theses, and conducting independent research in machine learning and computer vision.</p>
+                <ul>
+                  <li>Teaching 4–6 courses per year across all undergraduate levels</li>
+                  <li>Member of the Department ACM Committee</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="exp-card fade-in">
+            <div class="exp-logo">
+              <img src="logos/braculogo.png" alt="BracU" onerror="this.parentElement.textContent='AI LAB'">
+            </div>
+            <div class="exp-body">
+              <div class="exp-header">
+                <div class="exp-role-block">
+                  <div class="exp-role">Adjunct Lecturer</div>
+                  <div class="exp-org">Dept. of Computer Science &amp; Engineering, BRAC University</div>
+                </div>
+                <div class="exp-meta">
+                  <span class="exp-period">Oct 2024 – Sep 2025</span>
+                </div>
+              </div>
+              <div class="exp-desc">
+                <p>Contractual academic position delivering lectures and consulting students.</p>
+                <ul>
+                  <li>Taught 4–6 courses per year across all undergraduate levels</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="exp-card fade-in">
+            <div class="exp-logo">
+              <img src="logos/braculogo.png" alt="BracU" onerror="this.parentElement.textContent='UNI'">
+            </div>
+            <div class="exp-body">
+              <div class="exp-header">
+                <div class="exp-role-block">
+                  <div class="exp-role">Undergraduate Teaching Assistant</div>
+                  <div class="exp-org">Dept. of Computer Science &amp; Engineering, BRAC University</div>
+                </div>
+                <div class="exp-meta">
+                  <span class="exp-period">Jun 2022 – Dec 2023</span>
+                </div>
+              </div>
+              <div class="exp-desc">
+                <p>Part-time academic position helped students to understand any topic.</p>
+                <ul>
+                  <li>Assisted in teaching Algorithms course for 200+ students across multiple sections</li>
+                  <li>Conducted weekly lab sessions and consultation sessions to address students’ queries</li>
+                  <li>Evaluated assignments and quizzes, ensuring timely grading</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+      <div class="container">
+        <div class="section-header fade-in"><span class="label">Skills</span><h2>Technical Expertise</h2><p>Tools, frameworks, and methods I use regularly in project research and teaching.</p></div>
+        <div class="skills-grid fade-in">
+          <div class="skill-group"><h4>Programming</h4><div class="skill-pills"><span class="skill-pill">Python</span><span class="skill-pill">C++</span><span class="skill-pill">Java</span><span class="skill-pill">SQL</span></div></div>
+          <div class="skill-group"><h4>Machine Learning</h4><div class="skill-pills"><span class="skill-pill">Scikit-learn</span><span class="skill-pill">PyTorch</span><span class="skill-pill">TensorFlow</span><span class="skill-pill">Keras</span></div></div>
+          <div class="skill-group"><h4>Computer Vision</h4><div class="skill-pills"><span class="skill-pill">OpenCV</span></div></div>
+          <div class="skill-group"><h4>Data &amp; Analysis</h4><div class="skill-pills"><span class="skill-pill">Pandas</span><span class="skill-pill">NumPy</span><span class="skill-pill">Matplotlib</span><span class="skill-pill">Seaborn</span><span class="skill-pill">Jupyter</span></div></div>
+          <div class="skill-group"><h4>Research Tools</h4><div class="skill-pills"><span class="skill-pill">LaTeX</span><span class="skill-pill">Overleaf</span></div></div>
+          <div class="skill-group"><h4>Teaching</h4><div class="skill-pills"><span class="skill-pill">Curriculum Design</span><span class="skill-pill">Thesis Supervision</span><span class="skill-pill">Assessment Design</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+      <div class="container">
+        <div class="section-header fade-in">
+          <span class="label">Projects</span>
+          <h2>Open-Source Projects</h2>
+          <!--<p>Software and tools I have built for research, teaching, and the community.</p>-->
+        </div>
+        <div class="pub-filters fade-in" id="projects-filters">
+          <button class="pub-filter active" data-filter="all">All</button>
+          <button class="pub-filter" data-filter="active">Active</button>
+          <button class="pub-filter" data-filter="ongoing">Ongoing</button>
+          <button class="pub-filter" data-filter="completed">Completed</button>
+        </div>
+
+        <div class="cards-grid" id="projects-grid">
+
+          <div class="card fade-in" data-status="completed">
+            <div class="card-header">
+              <div class="card-header-left">
+                <div class="card-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                </div>
+                <h3>Car Price Prediction</h3>
+              </div>
+              <span class="card-badge completed"><span class="card-badge-dot"></span>Completed</span>
+            </div>
+            <p class="card-desc">Designed and implemented a car price prediction model achieving 90% accuracy through effective data preprocessing, feature engineering, and exploratory data analysis on a dataset of 10,000+ records. Visualized key insights using Matplotlib and Seaborn to better understand the factors affecting car prices.</p>
+            <div class="card-tags-plain"><span class="card-tag-plain">Python</span><span class="card-tag-plain">Scikit-learn</span><span class="card-tag-plain">Pandas</span><span class="card-tag-plain">Matplotlib</span><span class="card-tag-plain">Seaborn</span></div>
+            <div class="card-tags-accent"><span class="card-tag-accent">Machine Learning</span><span class="card-tag-accent">Feature Engineering</span><span class="card-tag-accent">Linear Regression</span></div>
+            <div class="card-links">
+              <a href="https://github.com/ImtiajEmon/Machine-Learning-Projects/tree/main/Car%20Price%20Prediction" target="_blank" class="card-link"><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>GitHub</a>
+              <a href="#projects" class="card-link"><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>Docs</a>
+            </div>
+          </div>
+
+          <div class="card fade-in" data-status="completed">
+            <div class="card-header">
+              <div class="card-header-left">
+                <div class="card-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                </div>
+                <h3>Pandas Case Study</h3>
+              </div>
+              <span class="card-badge completed"><span class="card-badge-dot"></span>Completed</span>
+            </div>
+            <p class="card-desc">Solved 60+ real-world data analysis problems using Pandas. Extracted actionable insights from multiple datasets for decision-making.</p>
+            <div class="card-tags-plain"><span class="card-tag-plain">Python</span><span class="card-tag-plain">NumPy</span><span class="card-tag-plain">Pandas</span></div>
+            <div class="card-tags-accent"><span class="card-tag-accent">Data Science</span><span class="card-tag-accent">Data Analysis</span></div>
+            <div class="card-links">
+              <a href="https://github.com/ImtiajEmon/Pandas-Case-Studies" target="_blank" class="card-link"><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>GitHub</a>
+              <a href="#projects" class="card-link"><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>Docs</a>
+            </div>
+          </div>
+
+          <div class="card fade-in" data-status="completed">
+            <div class="card-header">
+              <div class="card-header-left">
+                <div class="card-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                </div>
+                <h3>SQL Case Study</h3>
+              </div>
+              <span class="card-badge completed"><span class="card-badge-dot"></span>Completed</span>
+            </div>
+            <p class="card-desc">Solved 60+ real-world data analysis problems using SQL. Extracted actionable insights from multiple datasets for decision-making.</p>
+            <div class="card-tags-plain"><span class="card-tag-plain">SQL</span><span class="card-tag-plain">MySQL</span></div>
+            <div class="card-tags-accent"><span class="card-tag-accent">Data Science</span><span class="card-tag-accent">Data Analysis</span></div>
+            <div class="card-links">
+              <a href="https://github.com/ImtiajEmon/SQL-Case-Studies" target="_blank" class="card-link"><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>GitHub</a>
+              <a href="#projects" class="card-link"><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>Docs</a>
+            </div>
+          </div>
+
+          <div class="card fade-in" data-status="ongoing">
+            <div class="card-header">
+              <div class="card-header-left">
+                <div class="card-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+                </div>
+                <h3>Movie Recommender System</h3>
+              </div>
+              <span class="card-badge ongoing"><span class="card-badge-dot"></span>Ongoing</span>
+            </div>
+            <p class="card-desc">A content based movie recommender system using cosine similarity</p>
+            <div class="card-tags-plain"><span class="card-tag-plain">Python</span><span class="card-tag-plain">Pandas</span><span class="card-tag-plain">NumPy</span></div>
+            <div class="card-tags-accent"><span class="card-tag-accent">Machine Learning</span><span class="card-tag-accent">Data Science</span></div>
+            <div class="card-links">
+              <a href="#projects" class="card-link"><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>GitHub</a>
+              <a href="#projects" class="card-link"><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>Dataset</a>
+            </div>
+          </div>
+
+          <!--<div class="card fade-in" data-status="completed">
+            <div class="card-header">
+              <div class="card-header-left">
+                <div class="card-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+                </div>
+                <h3>AutoGrade ML</h3>
+              </div>
+              <span class="card-badge completed"><span class="card-badge-dot"></span>Completed</span>
+            </div>
+            <p class="card-desc">An automated grading assistant for programming assignments, using static analysis and test-case execution to provide instant structured feedback to students at scale.</p>
+            <div class="card-tags-plain"><span class="card-tag-plain">Python</span><span class="card-tag-plain">FastAPI</span><span class="card-tag-plain">Docker</span></div>
+            <div class="card-tags-accent"><span class="card-tag-accent">EdTech</span><span class="card-tag-accent">Automation</span><span class="card-tag-accent">Assessment</span></div>
+            <div class="card-links">
+              <a href="#" class="card-link"><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>GitHub</a>
+              <a href="#" class="card-link"><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>Demo</a>
+            </div>
+          </div>
+
+          <div class="card fade-in" data-status="active">
+            <div class="card-header">
+              <div class="card-header-left">
+                <div class="card-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                </div>
+                <h3>VisualQA Bengali</h3>
+              </div>
+              <span class="card-badge active"><span class="card-badge-dot"></span>Active</span>
+            </div>
+            <p class="card-desc">A multimodal visual question answering benchmark and baseline model for Bengali — the first of its kind, enabling evaluation of vision-language models on South Asian languages.</p>
+            <div class="card-tags-plain"><span class="card-tag-plain">VQA</span><span class="card-tag-plain">Multimodal</span><span class="card-tag-plain">Bengali</span></div>
+            <div class="card-tags-accent"><span class="card-tag-accent">Vision-Language</span><span class="card-tag-accent">Benchmark</span><span class="card-tag-accent">Research</span></div>
+            <div class="card-links">
+              <a href="#" class="card-link"><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>GitHub</a>
+              <a href="#" class="card-link"><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>Paper</a>
+            </div>
+          </div>-->
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements -->
+    <section id="achievements">
+      <div class="container">
+        <div class="section-header fade-in"><span class="label">Achievements</span><h2>Awards &amp; Certification</h2><p>Scholarships, research grants, academic honours, and competition results.</p></div>
+
+        <h3 style="text-align: center;">Awards</h3><br>
+        <div class="ach-grid">
+          <div class="ach-card fade-in">
+            <div class="ach-header">
+              <div class="ach-header-left">
+                <div class="ach-icon">🎓</div>
+                <h4>VC’s & Dean’s List</h4>
+              </div>
+              <span class="ach-year">2020 - 2023</span>
+            </div>
+            <p>Awarded for graduating with the highest distinction in the Department of CSE during undergraduate program.</p>
+            <span class="ach-cat">Academic Honour</span>
+          </div>
+
+          <div class="ach-card fade-in">
+            <div class="ach-header">
+              <div class="ach-header-left">
+                <div class="ach-icon">🏆</div>
+                <h4>Academic Scholarship</h4>
+              </div>
+              <span class="ach-year">2020 - 2023</span>
+            </div>
+            <p>Awarded merit based schlarship during undergraduate program.<br>BRAC University</p>
+            <span class="ach-cat">Scholarship</span>
+          </div>
+
+          <div class="ach-card fade-in">
+            <div class="ach-header">
+              <div class="ach-header-left">
+                <div class="ach-icon">🤖</div>
+                <h4>3rd Position</h4>
+              </div>
+              <span class="ach-year">2021</span>
+            </div>
+            <p>Placed 3rd in intra-university programming contest, Summer 2021, BRAC University.</p>
+            <span class="ach-cat">Competition</span>
+          </div>
+
+          <div class="ach-card fade-in">
+            <div class="ach-header">
+              <div class="ach-header-left">
+                <div class="ach-icon">🤖</div>
+                <h4>1st Position</h4>
+              </div>
+              <span class="ach-year">2020</span>
+            </div>
+            <p>Placed 1st in online workshop on programming skills– wrapping up contest, Fall 2020, BRAC University.</p>
+            <span class="ach-cat">Competition</span>
+          </div>
+        </div>
+
+      
+        <br><br>
+        <h3 style="text-align: center;">Certifications</h3><br>
+        <div class="ach-grid">
+          <div class="ach-card fade-in">
+            <div class="ach-header">
+              <div class="ach-header-left">
+                <div class="ach-icon"><img src="logos/certification logo/datacamp.png" alt="Coursera"></div>
+                <h4>Introduction to Data Science in Python</h4>
+              </div>
+              <span class="ach-year">2022</span>
+            </div>
+            <p>DataCamp</p>
+            <span class="ach-cat"><a href="https://drive.google.com/file/d/1dgZVpLLzqQ9hLw0rNHgsBQhlU0JTfAX3/view" target="_blank">Certification</a></span>
+            </div>
+
+            <div class="ach-card fade-in">
+            <div class="ach-header">
+              <div class="ach-header-left">
+                <div class="ach-icon"><img src="logos/certification logo/datacamp.png" alt="Coursera"></div>
+                <h4>Unsupervised Learning in Python</h4>
+              </div>
+              <span class="ach-year">2022</span>
+            </div>
+            <p>DataCamp</p>
+            <span class="ach-cat"><a href="https://drive.google.com/file/d/12EsFempDhdbjdrBK4DpUsQ2F_iF5VXpQ/view" target="_blank">Certification</a></span>
+            </div>
+
+            <div class="ach-card fade-in">
+            <div class="ach-header">
+              <div class="ach-header-left">
+                <div class="ach-icon"><img src="logos/certification logo/datacamp.png" alt="Coursera"></div>
+                <h4>Machine Learning with scikit-learn</h4>
+              </div>
+              <span class="ach-year">2022</span>
+            </div>
+            <p>DataCamp</p>
+            <span class="ach-cat"><a href="https://drive.google.com/file/d/1vlbc514UE14pDLfSdbAROFz9UxhALy24/view" target="_blank">Certification</a></span>
+            </div>
+
+            <div class="ach-card fade-in">
+            <div class="ach-header">
+              <div class="ach-header-left">
+                <div class="ach-icon"><img src="logos/certification logo/datacamp.png" alt="Coursera"></div>
+                <h4>Feature Engineering for Machine Learning in Python</h4>
+              </div>
+              <span class="ach-year">2022</span>
+            </div>
+            <p>DataCamp</p>
+            <span class="ach-cat"><a href="https://drive.google.com/file/d/1QgZ7Sq1n6Si9XGua7-BMntOfulEz_bYk/view?usp=sharing" target="_blank">Certification</a></span>
+            </div>
+
+            <div class="ach-card fade-in">
+            <div class="ach-header">
+              <div class="ach-header-left">
+                <div class="ach-icon"><img src="logos/certification logo/datacamp.png" alt="Coursera"></div>
+                <h4>Cleaning Data in Python</h4>
+              </div>
+              <span class="ach-year">2022</span>
+            </div>
+            <p>DataCamp</p>
+            <span class="ach-cat"><a href="https://drive.google.com/file/d/1qc8ELvvGtDWKI6o3XtUrD2WV8MnrIS94/view?usp=sharing" target="_blank">Certification</a></span>
+            </div>
+        </div>
+
+
+        <br><br>
+        <h3 style="text-align: center;">Additional</h3>
+        <h4>Solved 800+ problems in several online judges:</h4><br>
+        <div class="ach-grid">
+          <div class="ach-card fade-in">
+            <div class="ach-header">
+              <div class="ach-header-left">
+                <div class="ach-icon"><img src="logos/online judge logo/codeforces.png" alt="cf logo"></div>
+                <h4>Codeforces</h4>
+              </div>
+              <!--<span class="ach-year">2022</span>-->
+            </div>
+            <p>Solved 300+ problems</p>
+            <span class="ach-cat">Problem-solving, Competitive Programming</span>
+            </div>
+
+            <div class="ach-card fade-in">
+            <div class="ach-header">
+              <div class="ach-header-left">
+                <div class="ach-icon"><img src="logos/online judge logo/leetcode.jpg" alt="cf logo"></div>
+                <h4>LeetCode</h4>
+              </div>
+              <!--<span class="ach-year">2022</span>-->
+            </div>
+            <p>Solved 200+ problems</p>
+            <span class="ach-cat">Problem-solving, Competitive Programming</span>
+            </div>
+
+            <div class="ach-card fade-in">
+            <div class="ach-header">
+              <div class="ach-header-left">
+                <div class="ach-icon"><img src="logos/online judge logo/uri.png" alt="cf logo"></div>
+                <h4>beecrowd</h4>
+              </div>
+              <!--<span class="ach-year">2022</span>-->
+            </div>
+            <p>Solved 180+ problems</p>
+            <span class="ach-cat">Problem-solving, Competitive Programming</span>
+            </div>
+
+            <div class="ach-card fade-in">
+            <div class="ach-header">
+              <div class="ach-header-left">
+                <div class="ach-icon"><img src="logos/online judge logo/cses.jpg" alt="cf logo"></div>
+                <h4>CSES</h4>
+              </div>
+              <!--<span class="ach-year">2022</span>-->
+            </div>
+            <p>Solved 100+ problems</p>
+            <span class="ach-cat">Problem-solving, Competitive Programming</span>
+            </div>
+        </div>
+
+
+        <br>
+        <h4>Achieved 3 badges in Leetcode</h4><br>
+        <div class="ach-grid">
+          <div class="ach-card fade-in">
+            <div class="ach-header">
+              <div class="ach-header-left">
+                <div class="ach-icon"><img src="logos/online judge logo/leetcode.jpg" alt="cf logo"></div>
+                <h4>LeetCode Badges</h4>
+              </div>
+              <!--<span class="ach-year">2022</span>-->
+            </div>
+            <p>&bull; Introduction to Pandas &nbsp; &bull; LeetCode 75 &nbsp; &bull; SQL 50</p>
+            <span class="ach-cat">Problem-solving, Competitive Programming</span>
+            </div>
+        </div>
+
+
+      </div>
+    </section>
+
+    <!-- Blog -->
+    <section id="blog">
+      <div class="container">
+        <div class="section-header fade-in"><span class="label">Blog</span><h2>Writing &amp; Notes</h2><p>Tutorials, research commentary, and academic career notes — written to be genuinely useful.</p></div>
+        <div class="blog-grid">
+
+          <!-- Card 1 -->
+          <a href="#blog" class="blog-card fade-in">
+            <img src="logos/bloglogo/pandas.png" alt="pandas" class="portrait-img">
+            <div class="blog-body">
+              <div class="blog-meta">
+                <span class="blog-cat">Data Science</span>
+                <!--<span class="blog-read">8 min read</span>-->
+              </div>
+              <div class="blog-title">Pandas for Data Analysis & Data Science</div>
+              <div class="blog-excerpt"><b>What is Pandas?</b><br>Pandas is an open-source data analysis and manipulation library for Python. It provides powerful data structures to work with structured data seamlessly and efficiently. There are mainly two types of data in pandas.</div>
+              <div class="blog-keywords">
+                <span class="blog-keyword">Data Science</span>
+                <span class="blog-keyword">Data Visualization</span>
+                <span class="blog-keyword">Python</span>
+                <span class="blog-keyword">Pandas</span>
+              </div>
+              <div class="blog-footer">
+                <span class="blog-date">Coming soon</span>
+                <span class="blog-arrow">→</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Card 2 -->
+          <a href="#blog" class="blog-card fade-in">
+            <img src="logos/bloglogo/oop.png" alt="oop in java" class="portrait-img">
+            <div class="blog-body">
+              <div class="blog-meta">
+                <span class="blog-cat">OOP</span>
+                <!--<span class="blog-read">8 min read</span>-->
+              </div>
+              <div class="blog-title">Object Oriented Programming in Java</div>
+              <div class="blog-excerpt"><b>What is Object-Oriented Programming?</b><br>Object-Oriented Programming (OOP) is a programming paradigm based on the concept of objects, which are instances of classes. It is designed to make code more modular, reusable, and easier to maintain by organizing data and behavior together.</div>
+              <div class="blog-keywords">
+                <span class="blog-keyword">OOP</span>
+                <span class="blog-keyword">Programming</span>
+                <span class="blog-keyword">Java</span>
+              </div>
+              <div class="blog-footer">
+                <span class="blog-date">Coming soon</span>
+                <span class="blog-arrow">→</span>
+              </div>
+            </div>
+          </a>
+
+          
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <div class="container">
+        <div class="section-header fade-in"><span class="label">Contact</span><h2>Get in Touch</h2><p>Open to PhD, research collaborations, Data Scientist role.</p></div>
+        <div class="contact-grid">
+
+          <!-- Social links -->
+          <div class="contact-links fade-in">
+            <a href="mailto:imtiajhossain.cse@diu.edu.bd" class="contact-link">
+              <div class="contact-link-icon"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+              <div class="contact-link-text"><div class="name">Email</div><div class="handle">Work: imtiajhossain.cse@diu.edu.bd</div><div class="handle">Personal: imtiaj.10110@gmail.com</div></div>
+            </a>
+            <a href="https://scholar.google.com" target="_blank" rel="noopener" class="contact-link">
+              <div class="contact-link-icon"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div>
+              <div class="contact-link-text"><div class="name">Google Scholar</div><div class="handle">scholar.google.com</div></div>
+            </a>
+            <a href="https://github.com/imtiajemon" target="_blank" rel="noopener" class="contact-link">
+              <div class="contact-link-icon"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></div>
+              <div class="contact-link-text"><div class="name">GitHub</div><div class="handle">github.com/imtiajemon</div></div>
+            </a>
+            <a href="https://linkedin.com/in/imtiaj-hossain" target="_blank" rel="noopener" class="contact-link">
+              <div class="contact-link-icon"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></div>
+              <div class="contact-link-text"><div class="name">LinkedIn</div><div class="handle">linkedin.com/in/imtiaj-hossain</div></div>
+            </a>
+          </div>
+
+          <!-- Contact form (Web3Forms — real email delivery, no backend needed) -->
+          <form class="contact-form fade-in" id="contact-form" novalidate>
+            <!-- Honeypot spam filter — must stay empty -->
+            <input type="checkbox" name="botcheck" style="display:none">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="cf-name">Your Name</label>
+                <input type="text" id="cf-name" name="from_name" placeholder="Write your name here..." required>
+              </div>
+              <div class="form-group">
+                <label for="cf-email">Email Address</label>
+                <input type="email" id="cf-email" name="from_email" placeholder="Write your email address here..." required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="cf-subject">Subject</label>
+              <input type="text" id="cf-subject" name="subject" placeholder="Write your subject here..." required>
+            </div>
+            <div class="form-group">
+              <label for="cf-message">Message</label>
+              <textarea id="cf-message" name="message" rows="5" placeholder="Hi, I would like to discuss..." required></textarea>
+            </div>
+            <div class="form-submit-wrap">
+              <button type="submit" class="btn btn-primary" id="cf-submit">
+                <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                Send Message
+              </button>
+              <div class="form-status" id="cf-status"></div>
+            </div>
+            <p class="form-note">Your message will be sent directly to my email inbox.</p>
+          </form>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ─── FOOTER ───────────────────────────────────────────────── -->
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <span class="name">Md Imtiaj Hossain</span>
+        <span class="copy">© 2026 · Lecturer, Dept. of CSE · Daffodil International University (DIU)</span>
+      </div>
+      <p class="footer-quote">"The goal of science is not to open a door to infinite wisdom, but to set a limit to infinite error." — Bertolt Brecht</p>
+      <div class="footer-socials">
+        <a href="mailto:imtiajhossain.cse@diu.edu.bd" class="footer-social" aria-label="Email"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></a>
+        <a href="https://github.com/imtiajemon" target="_blank" rel="noopener" class="footer-social" aria-label="GitHub"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></a>
+        <a href="https://linkedin.com/in/imtiaj-hossain" target="_blank" rel="noopener" class="footer-social" aria-label="LinkedIn"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+        <a href="https://scholar.google.com" target="_blank" rel="noopener" class="footer-social" aria-label="Google Scholar"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button id="back-to-top" aria-label="Back to top" title="Back to top">
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <!-- JS -->
+  <script src="js/main.js"></script>
+</body>
+</html>
