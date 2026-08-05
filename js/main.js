@@ -282,7 +282,7 @@ if (contactForm) {
     if (WEB3_ACCESS_KEY === '885026ba-0641-4450-b184-c2ca7b53b3fd') {
       // Fallback to mailto if key not yet set
       const body   = `Name: ${name}\nEmail: ${email}\n\n${message}`;
-      const mailto = `mailto:yourname@university.edu.bd?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      const mailto = `mailto:imtiaj.10110@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
       window.location.href = mailto;
       showStatus('success', '✓ Your email client has opened. Please click Send there to deliver your message.');
       return;
