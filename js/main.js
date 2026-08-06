@@ -234,13 +234,9 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 
 /* ─── CONTACT FORM (Web3Forms — sends real email, no backend needed) ─── */
 /*
- * HOW TO SET UP (takes 2 minutes):
- *  1. Go to https://web3forms.com
- *  2. Enter YOUR email address → click "Create Access Key"
- *  3. Copy the key and paste it below replacing YOUR_ACCESS_KEY_HERE
- *  That's it. Messages will arrive in your inbox instantly.
+ *Formspree
  */
-const WEB3_ACCESS_KEY = '885026ba-0641-4450-b184-c2ca7b53b3fd'; // ← paste your key here
+const FORMSPREE_URL = 'https://formspree.io/f/mjybvjyk';
 
 const contactForm = document.getElementById('contact-form');
 const cfSubmit    = document.getElementById('cf-submit');
@@ -278,32 +274,16 @@ if (contactForm) {
     if (!subject) { showStatus('error', 'Please enter a subject.'); return; }
     if (!message) { showStatus('error', 'Please enter a message.'); return; }
 
-    // Check key is configured
-    if (WEB3_ACCESS_KEY === '885026ba-0641-4450-b184-c2ca7b53b3fd') {
-      // Fallback to mailto if key not yet set
-      const body   = `Name: ${name}\nEmail: ${email}\n\n${message}`;
-      const mailto = `mailto:imtiaj.10110@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-      window.location.href = mailto;
-      showStatus('success', '✓ Your email client has opened. Please click Send there to deliver your message.');
-      return;
-    }
 
     setSubmitState(true);
     showStatus('', '');
 
     try {
-      const res = await fetch('https://api.web3forms.com/submit', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-        body: JSON.stringify({
-          access_key: WEB3_ACCESS_KEY,
-          name,
-          email,
-          subject,
-          message,
-          botcheck: '',        // honeypot — leave empty
-        }),
-      });
+      const res = await fetch(FORMSPREE_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify({ name, email, subject, message }),
+    });
 
       const data = await res.json();
 
